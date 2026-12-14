@@ -35,7 +35,6 @@ N_Vector N_VNewEmpty_MultiFab(sunindextype length, ::sundials::Context* sunctx)
     v->ops->nvclone      = N_VClone_MultiFab;
     v->ops->nvcloneempty = N_VCloneEmpty_MultiFab;
     v->ops->nvdestroy    = N_VDestroy_MultiFab;
-    v->ops->nvspace      = N_VSpace_MultiFab;
     v->ops->nvgetlength  = N_VGetLength_MultiFab;
 
     /* standard vector operations */
